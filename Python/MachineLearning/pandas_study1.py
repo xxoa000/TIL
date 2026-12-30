@@ -79,3 +79,7 @@ df2 = pd.DataFrame({'이름': ['강감찬', '유관순'], '점수': [72, 91]})
 #   axis: 축, 0 - 기본값,행 기준으로 위아래로 결합 / 1 - 열 기준으로 좌우로 결합
 result = pd.concat([df1, df2], axis=0)
 result
+
+# 인덱스 재정렬 (중복 방지)
+result = pd.concat([df1, df2], axis=0, ignore_index=True)
+result
